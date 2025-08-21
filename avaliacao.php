@@ -55,6 +55,7 @@
 
         <p><a href="javascript:history.go(-1)">Voltar para página anterior</a></p>
         <p><a href="index.html">Voltar para a página inicial</a></p>
+        <p>Tenha um bom dia</p>
     </main>
 </body>
 </html>
